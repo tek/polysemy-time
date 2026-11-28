@@ -2,9 +2,9 @@
   latest = {
     aeson = {
   meta = {
-    sha256 = "0kd3l4hkgvr9ihrv88mpy2nw02cc287g1zwi9imwj7d8n6ch6rzr";
+    sha256 = "1d34cwdmqx0g2ri64lnx5mkq7cl053pqa3wjq8dxjq2ng58jx6q1";
     url = "https://hackage.haskell.org";
-    ver = "2.3.2.0";
+    ver = "2.3.3.0";
   };
   drv = { mkDerivation, base, base-compat, base-orphans, base16-bytestring
 , bytestring, character-ps, containers, data-fix, deepseq, Diff
@@ -19,8 +19,8 @@
 }:
 mkDerivation {
   pname = "aeson";
-  version = "2.3.2.0";
-  src = /nix/store/q1402a337yw6nh6yzmsc492sq6g1d4nd-source;
+  version = "2.3.3.0";
+  src = /nix/store/j1j3bqzn0fyxscnpdadbj0ia1f5wnwm5-source;
   libraryHaskellDepends = [
     base bytestring character-ps containers data-fix deepseq dlist
     exceptions hashable indexed-traversable integer-conversion

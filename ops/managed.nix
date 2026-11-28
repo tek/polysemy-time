@@ -71,7 +71,7 @@
   };
   versions = {
     latest = {
-      aeson = "2.3.2.0";
+      aeson = "2.3.3.0";
       base = "4.21.0.0";
       chronos = "1.1.7.0";
       incipit-core = "0.7.0.2";
@@ -108,8 +108,8 @@
   overrides = {
     latest = {
       aeson = {
-        version = "2.3.2.0";
-        hash = "0kd3l4hkgvr9ihrv88mpy2nw02cc287g1zwi9imwj7d8n6ch6rzr";
+        version = "2.3.3.0";
+        hash = "1d34cwdmqx0g2ri64lnx5mkq7cl053pqa3wjq8dxjq2ng58jx6q1";
         repo = "hackage.haskell.org";
       };
       chronos = {
